@@ -148,7 +148,5 @@ docs/                architecture diagram
 
 ## Authors
 
-## Authors
-
 [Rahil Dublish](https://github.com/rahildublish24-max), [Pranav Nadukuda](https://github.com/Pranav-Nadukuda) and [V. Vishal Karthik](https://github.com/vishal-karthik-haha). Department of Electrical and Computer Engineering, Shiv Nadar University.
 
