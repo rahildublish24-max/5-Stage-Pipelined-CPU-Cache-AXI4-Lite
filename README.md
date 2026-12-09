@@ -150,4 +150,3 @@ docs/                architecture diagram
 
 Rahil Dublish, Pranav Nadukuda and V. Vishal Karthik. Department of Electrical and Computer Engineering, Shiv Nadar University.
 
-Originally developed as a course project; original repository: [vishal-karthik-haha/5-Stage-Pipelined-Processor-Cache-Memory-AXI](https://github.com/vishal-karthik-haha/5-Stage-Pipelined-Processor-Cache-Memory-AXI).
